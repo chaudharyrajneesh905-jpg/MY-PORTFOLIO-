@@ -1,0 +1,195 @@
+<!doctype html> 
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Rajneesh Chaudhary — Cybersecurity Student & Ethical Hacker</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;900&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#071020; --card:#0b1220; --muted:#94a3b8; --accent:#ef4444; --glass: rgba(255,255,255,0.03);
+      --max-w:1100px; font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:linear-gradient(180deg,#071028 0%, #0b1220 100%);color:#e6eef8;line-height:1.5}
+    .container{max-width:var(--max-w);margin:32px auto;padding:24px}
+    header{display:flex;align-items:center;justify-content:space-between;margin-bottom:28px;gap:16px}
+    .brand{display:flex;gap:14px;align-items:center}
+    .logo{width:56px;height:56px;border-radius:12px;background:linear-gradient(135deg,var(--accent),#f97316);display:flex;align-items:center;justify-content:center;font-weight:800}
+    nav a{color:var(--muted);text-decoration:none;margin-left:18px;font-weight:600}
+    nav a:hover{color:#fff}
+
+    /* HERO section - single column */
+    .hero{display:block;margin-bottom:32px}
+    .hero-card{background:var(--card);padding:28px;border-radius:14px;box-shadow:0 6px 30px rgba(2,6,23,0.6);border:1px solid rgba(255,255,255,0.02)}
+    .hero-title{font-size:30px;font-weight:800;margin:0 0 8px}
+    .subtitle{color:var(--muted);margin-bottom:12px}
+    .bio{color:#dbeafe}
+    .cta-row{display:flex;gap:12px;margin-top:16px}
+    .btn{background:var(--accent);color:white;padding:10px 14px;border-radius:10px;text-decoration:none;font-weight:700;border:none;cursor:pointer}
+    .btn.ghost{background:transparent;border:1px solid rgba(255,255,255,0.06);color:var(--muted)}
+
+    .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-bottom:22px}
+    .card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));padding:18px;border-radius:12px;border:1px solid rgba(255,255,255,0.02)}
+    h3{margin:0 0 12px}
+    .skill-list{display:flex;flex-direction:column;gap:8px}
+    .skill{display:flex;justify-content:space-between;align-items:center}
+    .skill .name{color:#e6eef8}
+    .skill .level{color:var(--muted);font-size:13px}
+
+    .projects{display:flex;flex-direction:column;gap:12px}
+    .project{padding:12px;border-radius:10px;background:rgba(255,255,255,0.02);border:1px solid rgba(255,255,255,0.02)}
+    .meta{color:var(--muted);font-size:13px}
+
+    footer{margin-top:28px;color:var(--muted);text-align:center;padding:10px}
+
+    @media(max-width:980px){.grid-3{grid-template-columns:1fr 1fr}}
+    @media(max-width:640px){.grid-3{grid-template-columns:1fr} header{flex-direction:column;align-items:flex-start;gap:12px}}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo">RC</div>
+        <div>
+          <div style="font-weight:800">RAJNEESH CHAUDHARY</div>
+          <div style="color:var(--muted);font-size:13px">Cybersecurity Student • Ethical Hacker • Web Developer</div>
+        </div>
+      </div>
+      <nav>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#certs">Certificates</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <div class="hero-card">
+        <h1 class="hero-title">Hi — I'm Rajneesh<br><span style="font-weight:600;color:var(--muted);font-size:18px">Cybersecurity student & Ethical Hacker</span></h1>
+        <p class="subtitle">Penetration testing • Network security • Secure web development</p>
+        <p class="bio">I’m a Cybersecurity student passionate about ethical hacking, penetration testing, and building secure digital systems. I enjoy identifying vulnerabilities and developing strategies to protect networks and data.</p>
+
+        <div class="cta-row">
+          <a class="btn" href="#projects">See Projects</a>
+          <a class="btn ghost" href="#contact">Contact</a>
+          <button class="btn" id="copyEmail">Copy Email</button>
+        </div>
+
+        <div style="margin-top:16px;color:var(--muted);font-size:14px">
+          <strong>Education:</strong> Completed BCA (HPU). Currently pursuing MCA (1st year).
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="grid-3">
+      <div class="card">
+        <h3>Technical Skills</h3>
+        <div class="skill-list">
+          <div class="skill"><div class="name">Network Security</div><div class="level">Advanced</div></div>
+          <div class="skill"><div class="name">Penetration Testing</div><div class="level">Advanced</div></div>
+          <div class="skill"><div class="name">Python</div><div class="level">Intermediate</div></div>
+          <div class="skill"><div class="name">Linux</div><div class="level">Intermediate</div></div>
+          <div class="skill"><div class="name">SQL</div><div class="level">Intermediate</div></div>
+          <div class="skill"><div class="name">Firewalls & IDS/IPS</div><div class="level">Intermediate</div></div>
+          <div class="skill"><div class="name">Cisco Packet Tracer</div><div class="level">Intermediate</div></div>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>Soft Skills</h3>
+        <ul style="color:var(--muted);margin:0;padding-left:16px">
+          <li>Communication</li>
+          <li>Problem Solving</li>
+          <li>Team Collaboration</li>
+          <li>Time Management</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h3>Contact</h3>
+        <p style="margin:6px 0;color:var(--muted)">Email: <a href="mailto:chaudharyrajneesh905@gmail.com" style="color:#fff">chaudharyrajneesh905@gmail.com</a></p>
+        <p style="margin:6px 0;color:var(--muted)">LinkedIn: <a href="https://www.linkedin.com/in/rajneesh-chaudhary-838560280" style="color:#fff" target="_blank" rel="noopener noreferrer">linkedin.com/in/rajneesh-chaudhary-838560280</a></p>
+        <p style="margin:6px 0;color:var(--muted)">GitHub: <a href="https://github.com/chaudharyrajneesh905-jpg/Rajneesh-chaudhary" style="color:#fff" target="_blank" rel="noopener noreferrer">github.com/chaudharyrajneesh905-jpg/Rajneesh-chaudhary</a></p>
+      </div>
+    </section>
+
+    <section id="projects" style="margin-bottom:22px">
+      <h2 style="margin-bottom:12px">Projects / Portfolio</h2>
+      <div class="projects">
+        <div class="project">
+          <div style="display:flex;justify-content:space-between;align-items:center">
+            <div>
+              <div style="font-weight:700">Network Security Simulation — Cisco Packet Tracer</div>
+              <div class="meta">Built and secured a simulated enterprise network; configured routers, switches, and firewalls; implemented ACLs for access control.</div>
+            </div>
+            <div style="text-align:right;color:var(--muted)">Tools: Cisco Packet Tracer, ACLs, Router/Switch config</div>
+          </div>
+        </div>
+
+        <div class="project">
+          <div style="display:flex;justify-content:space-between;align-items:center">
+            <div>
+              <div style="font-weight:700">Penetration Testing Walkthrough</div>
+              <div class="meta">Performed vulnerability scans and manual pentesting on a lab web application; documented findings and remediation steps.</div>
+            </div>
+            <div style="text-align:right;color:var(--muted)">Tools: Nmap, Burp Suite, Metasploit</div>
+          </div>
+        </div>
+
+        <div class="project">
+          <div style="display:flex;justify-content:space-between;align-items:center">
+            <div>
+              <div style="font-weight:700">Secure Web App — Full Stack</div>
+              <div class="meta">Developed a web app with authentication and input validation; applied secure coding practices.</div>
+            </div>
+            <div style="text-align:right;color:var(--muted)">Tools: Python (Flask), SQL</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="certs" style="margin-bottom:18px">
+      <h2 style="margin-bottom:12px">Certificates</h2>
+      <div class="card" style="padding:14px">
+        <ul style="margin:0;padding-left:16px;color:var(--muted)">
+          <li>Ethical Hacker</li>
+          <li>Cisco (networking / Packet Tracer)</li>
+          <li>Full Stack Development</li>
+          <li>Diploma in Computer Application (DCA)</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="education" style="margin-bottom:18px">
+      <h2 style="margin-bottom:12px">Education</h2>
+      <div class="card">
+        <p style="margin:0;color:var(--muted)"><strong>BCA</strong> — HPU<br>
+        <strong>Currently:</strong> MCA (1st year)</p>
+      </div>
+    </section>
+
+    <section id="languages" style="margin-bottom:18px">
+      <h2 style="margin-bottom:12px">Languages</h2>
+      <div class="card">
+        <p style="margin:0;color:var(--muted)">English — Fluent<br>Hindi — Fluent</p>
+      </div>
+    </section>
+
+    <footer id="contact">
+      <div style="margin-bottom:8px">Want to collaborate? Email me at <a href="mailto:chaudharyrajneesh905@gmail.com" style="color:#fff">chaudharyrajneesh905@gmail.com</a></div>
+      <div style="font-size:13px;color:var(--muted)">© <span id="year"></span> Rajneesh Chaudhary — Designed with focus on security & clarity.</div>
+    </footer>
+  </div>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    document.getElementById('copyEmail').addEventListener('click', function(){
+      navigator.clipboard && navigator.clipboard.writeText('chaudharyrajneesh905@gmail.com');
+      this.textContent = 'Copied';
+      setTimeout(()=> this.textContent = 'Copy Email',1200);
+    });
+  </script>
+</body>
+</html>
